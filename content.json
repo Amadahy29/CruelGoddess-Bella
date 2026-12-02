@@ -15,6 +15,14 @@
 },
   
   {
+  "id": "item-1796232953279",
+  "type": "pics",
+  "price": "50",
+  "url": "media/thumbs/HGLUVNyWQAE-oJg.jpeg",
+  "date": "2026-12-02"
+},
+  
+  {
     "id": "sample-1",
     "title": "Sample Photoset (replace me)",
     "type": "pics",
